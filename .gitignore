@@ -1,0 +1,106 @@
+# ==============================================================================
+#                      FaceAttend Root GitIgnore Configuration
+# ==============================================================================
+
+# OS Metadata
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Icon\r
+Thumbs.db
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ------------------------------------------------------------------------------
+# Backend (Python / Flask) Ignored Files
+# ------------------------------------------------------------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+active_env/
+
+# Environment Variables (Sensitive)
+backend/.env
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+backend/.env.production.local
+
+# Project specific generated directories/models
+backend/face_data/
+backend/models/face_model.yml
+
+# ------------------------------------------------------------------------------
+# Frontend (Next.js / Node) Ignored Files
+# ------------------------------------------------------------------------------
+
+# Dependency directories
+node_modules/
+frontend/node_modules/
+jspm_packages/
+
+# Next.js build and development artifacts
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js environmental variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Vercel deployment artifacts
+frontend/.vercel
+
+# TypeScript build info
+*.tsbuildinfo
+frontend/next-env.d.ts
